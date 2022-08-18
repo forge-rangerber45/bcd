@@ -28,7 +28,7 @@ function floorFormatter(value, digits = 6) {
 }
 
 function defaultFormatter(value) {
-  return value;
+  return value.toLocaleString(undefined);
 }
 
 export default {
@@ -114,6 +114,21 @@ export default {
         },
         scrollbar: {
           enabled: false,
+        },
+        exporting: {
+          enabled: true,
+          buttons: {
+            contextButton: {
+              enabled:true,
+              titleKey: 'contextButtonTitle',
+              symbolFill: '#00000000',
+              symbolStrokeWidth: 1,
+              symbolStroke: "var(--v-primary-base)",
+              theme: {
+                fill: 'transparent'
+              }
+            }
+          },
         },
         xAxis: {
           type: "datetime",
